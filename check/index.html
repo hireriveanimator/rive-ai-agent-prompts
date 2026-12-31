@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rive AI Agent review check</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; }
+    canvas { width: 320px; height: 320px; border: 1px solid #ddd; }
+    .pass { color: #137333; } .fail { color: #c5221f; }
+    li { font-family: ui-monospace, monospace; }
+  </style>
+</head>
+<body>
+  <h1>Rive AI Agent review check</h1>
+  <p>
+    <label>.riv file <input type="file" id="riv" accept=".riv"></label>
+    <label>Contract JSON <input type="file" id="contract" accept=".json"></label>
+    <button id="run">Check</button>
+  </p>
+  <canvas id="canvas"></canvas>
+  <ul id="out"></ul>
+  <script src="https://unpkg.com/@rive-app/canvas@2.61.0"></script>
+  <script src="check.js"></script>
+</body>
+</html>

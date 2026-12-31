@@ -1,0 +1,11 @@
+{
+  "artboard": "LikeButton",
+  "stateMachine": "Main",
+  "viewModel": "LikeButtonVM",
+  "properties": [
+    { "name": "isLiked", "type": "boolean" },
+    { "name": "count", "type": "number" },
+    { "name": "label", "type": "string" },
+    { "name": "tap", "type": "trigger" }
+  ]
+}
